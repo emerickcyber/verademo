@@ -1,8 +1,6 @@
 name: Veracode Pipeline Scan (PR Gate)
 
-on:
-  pull_request:
-    branches: [ "main" ]
+on: push
 
 jobs:
   build-and-pipeline-scan:
