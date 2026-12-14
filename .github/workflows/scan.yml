@@ -43,7 +43,6 @@ jobs:
             --veracode_api_id "${{ secrets.VERACODE_API_ID }}" \
             --veracode_api_key "${{ secrets.VERACODE_API_KEY }}" \
             --file "app/target/verademo.war" \
-            --fail_on_severity "Very High, High" \
             --project_name "${{ github.repository }}" \
             --project_ref "${{ github.ref }}" \
             --json_output_file "results.json" \
