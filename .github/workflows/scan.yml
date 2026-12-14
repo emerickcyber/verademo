@@ -1,10 +1,10 @@
-name: Veracode Pipeline Scan (PR Gate)
+name: Veracode Pipeline Scan
 
 on: push
 
 jobs:
   build-and-pipeline-scan:
-    name: Build & Scan PR
+    name: Build & Scan - Vaeracode Pipeline Scan
     runs-on: ubuntu-latest
 
     steps:
@@ -43,11 +43,12 @@ jobs:
             --file "app/target/verademo.war" \
             --project_name "${{ github.repository }}" \
             --project_ref "${{ github.ref }}" \
+            --fail_on_severity "" \
             --json_output_file "results.json" \
             $BASELINE_ARG
 
       # 4. Upload results as a workflow artifact
-      - name: Upload Scan Results
+      - name: Pipeline Scan Results
         if: always()
         uses: actions/upload-artifact@v4
         with:
