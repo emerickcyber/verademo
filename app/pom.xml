@@ -15,7 +15,7 @@
 		<relativePath/>
 	</parent>
 
-	<!--Component Version Properties -->
+	<!--Component Version Properties a -->
 	<!--New comment -->
 	<properties>
 		<spring.version>4.3.10.RELEASE</spring.version>
