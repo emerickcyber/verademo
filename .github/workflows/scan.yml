@@ -43,7 +43,7 @@ jobs:
             --file "app/target/verademo.war" \
             --project_name "${{ github.repository }}" \
             --project_ref "${{ github.ref }}" \
-            --fail_on_severity "" \
+            --fail_on_severity "Very High, High" \
             --json_output_file "results.json" \
             $BASELINE_ARG
 
